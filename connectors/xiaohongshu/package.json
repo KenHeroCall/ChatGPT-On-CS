@@ -1,0 +1,1 @@
+{"name": "zhilingquan-xiaohongshu-connector", "version": "0.1.0", "private": true, "description": "智邻圈 AI 电商客服 · 小红书千帆连接器", "main": "connector.js", "scripts": {"start": "node connector.js", "test": "node test.js"}, "dependencies": {"socket.io-client": "^4.7.0"}, "license": "AGPL-3.0"}
