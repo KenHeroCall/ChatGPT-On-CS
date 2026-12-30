@@ -13,6 +13,7 @@ jobs:
         with:
           node-version: 20
           cache: pnpm
+      - run: node scripts/apply-brand-icon.js
       - run: pnpm install --ignore-scripts --no-frozen-lockfile
       - run: pnpm run build
       - run: pnpm exec electron-builder build --win nsis --publish never
