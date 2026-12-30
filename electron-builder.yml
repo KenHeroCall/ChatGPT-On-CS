@@ -3,6 +3,7 @@ productName: 智邻圈AI客服
 asar: true
 asarUnpack: "**\\*.{node,dll}"
 compression: maximum
+npmRebuild: false
 files:
   - dist
   - node_modules
