@@ -1,0 +1,1 @@
+{"dependencies":{"socket.io-client":"^4.7.0"},"description":"智邻圈 AI 电商客服 · 拼多多连接器（对接桌面端本地后端 socket 协议）","license":"AGPL-3.0","main":"connector.js","name":"zhilingquan-pinduoduo-connector","private":true,"scripts":{"start":"node connector.js","test":"node test.js"},"version":"0.1.0"}
