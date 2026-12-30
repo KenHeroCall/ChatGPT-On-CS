@@ -203,28 +203,14 @@ export class DispatchService {
   }
 
   public async getAllPlatforms(): Promise<Platform[]> {
-    const maxRetries = 10;
-    let attempt = 0;
-
-    while (attempt < maxRetries) {
-      try {
-        // eslint-disable-next-line no-await-in-loop
-        const data = await emitAndWait<Platform[]>(
-          this.io,
-          'strategyService-getAppsInfo',
-        );
-        return data;
-      } catch (error) {
-        // eslint-disable-next-line no-await-in-loop
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-        attempt++;
-        console.error(`Attempt ${attempt} failed to update strategies`, error);
-        if (attempt >= maxRetries) {
-          return [];
-        }
-      }
-    }
-
-    return [];
+    // 智邻圈自研连接器平台列表（原闭源后端进程不在开源仓库内）
+    return [
+      { id: 'pinduoduo', name: '拼多多', desc: '拼多多商家客服' },
+      { id: 'win_qianniu', name: '淘宝/天猫·千牛', desc: '千牛客服' },
+      { id: 'jinritemai', name: '抖店·飞鸽', desc: '抖店飞鸽客服' },
+      { id: 'jd_jingmai', name: '京东·京麦', desc: '京东京麦客服' },
+      { id: 'kuaishou', name: '快手小店', desc: '快手小店客服' },
+      { id: 'xiaohongshu', name: '小红书·千帆', desc: '小红书千帆客服' },
+    ];
   }
 }
