@@ -362,7 +362,7 @@ export async function deleteCustomPlugin(id: number) {
 export async function getThirdPartyPluginList(): Promise<Plugin[] | null> {
   try {
     const data = await axios.get(
-      'https://update.wizgadg.top/statics/chatgpt-on-cs/plugins.json',
+      '',
     );
     console.log(data);
     if (data.status === 200) {

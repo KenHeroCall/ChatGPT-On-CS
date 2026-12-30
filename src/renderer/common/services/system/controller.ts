@@ -51,7 +51,7 @@ export const getVersionInfo = async (currentVersion: string) => {
   try {
     const response = await axios.get<
       Array<{ version: string; url: string; description: string }>
-    >('https://update.wizgadg.top/check-update/chatgpt-on-cs');
+    >('');
 
     const { data } = response;
     // 过滤出所有比当前版本新的版本

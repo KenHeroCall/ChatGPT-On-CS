@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const UMAMI_API_ENDPOINT = 'https://anl.wizgadg.top/api/send';
+const UMAMI_API_ENDPOINT = '';
 const SITE_ID = 'eb4d2b94-6054-454d-8369-d4f443f75a99';
 
 interface EventData {
