@@ -16,7 +16,13 @@ jobs:
       - run: node scripts/apply-brand-icon.js
       - run: pnpm install --ignore-scripts --no-frozen-lockfile
       - run: pnpm run build
-      - run: cd release/app && npm install sqlite3@5.1.7 bindings --runtime=electron --target=26.6.10 --dist-url=https://electronjs.org/headers
+      - run: cd release/app && npm install sqlite3@5.1.7 bindings --build-from-source=false
+        env:
+          npm_config_runtime: electron
+          npm_config_target: 26.6.10
+          npm_config_disturl: https://electronjs.org/headers
+          npm_config_arch: x64
+          npm_config_target_arch: x64
       - run: pnpm exec electron-builder build --win nsis --publish never
       - uses: actions/upload-artifact@v4
         with:
