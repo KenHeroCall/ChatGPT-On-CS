@@ -183,23 +183,11 @@ export class DispatchService {
       }[]
     | null
   > {
-    try {
-      return await emitAndWait(
-        this.io,
-        'strategyService-updateTasks',
-        {
-          tasks: tasks.map((task) => ({
-            task_id: task.id,
-            app_id: task.app_id,
-            env_id: task.env_id,
-          })),
-        },
-        20000,
-      );
-    } catch (error) {
-      console.error('Failed to add task', error);
-      return null;
-    }
+    // 智邻圈本地任务管理（原闭源后端进程不在开源仓库内）
+    return tasks.map((task) => ({
+      task_id: String(task.id),
+      env_id: task.env_id || `env-${task.id}`,
+    }));
   }
 
   public async getAllPlatforms(): Promise<Platform[]> {
