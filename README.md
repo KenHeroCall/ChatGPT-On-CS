@@ -1,3 +1,9 @@
+# 智邻圈 AI 电商客服（二次开发版）
+
+本仓库由宁夏智邻圈网络科技有限公司基于 [cs-lazy-tools/ChatGPT-On-CS](https://github.com/cs-lazy-tools/ChatGPT-On-CS) 二次开发，遵循 **AGPL-3.0** 开源协议（见 LICENSE）。软件本身免费开放源码；智邻圈的收费服务为部署实施、平台对接配置、知识库建设调优与运维支持。本仓库与原作者无合作或授权关系，原版权声明保留。
+
+---
+
 <div align="center">
 
 <a href="https://jinxiaoai.com/?utm_source=github&utm_medium=readme&utm_campaign=repo_hero&utm_content=logo"><img src="./docs/logo.png" width="180" height="180" alt="金销数据云客服 logo"></a>
