@@ -5,7 +5,7 @@ import { NORMAL_PLUGIN } from './normal';
 export const SystemPluginList = [
   {
     type: 'guide',
-    title: '我有兴趣为懒人客服\n贡献工具',
+    title: '我有兴趣为智邻圈AI客服\n贡献工具',
     description: '',
     tags: [],
     icon: '📘',

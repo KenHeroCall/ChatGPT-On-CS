@@ -30,7 +30,7 @@ const Navbar = () => {
       height="60px"
     >
       <Text as="h1" fontSize="2em" letterSpacing="tighter" className="font-zh">
-        懒人客服
+        智邻圈AI客服
       </Text>
 
       <Box display={{ md: 'flex' }} gap="1rem">

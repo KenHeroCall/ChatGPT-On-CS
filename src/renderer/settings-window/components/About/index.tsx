@@ -79,7 +79,7 @@ const AboutPage: React.FC = () => {
 * [Gitee](https://gitee.com/alsritter/ChatGPT-On-CS) (国内用户推荐)
 
 ## 联系方式
-扫码添加微信小助手，备注 “懒人客服” 即可。
+扫码添加微信小助手，备注 “智邻圈AI客服” 即可。
 
 ![](https://image.quicktoolset.top/img202406172039969.png)
       `}
@@ -91,7 +91,7 @@ const AboutPage: React.FC = () => {
       <Box p={5}>
         <Stack spacing={3}>
           <Text fontWeight="bold">版本信息</Text>
-          <Text>懒人客服 {currentVersion}</Text>
+          <Text>智邻圈AI客服 {currentVersion}</Text>
 
           {/* 检查更新 */}
           <Button size="sm" onClick={checkUpdate}>
