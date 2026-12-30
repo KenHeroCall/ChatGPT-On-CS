@@ -27,7 +27,7 @@ export const createWindow = async (args: string[]) => {
   };
 
   dataviewWindow = new BrowserWindow({
-    show: false,
+    show: true,
     width: 1024,
     height: 728,
     icon: getAssetPath('icon.png'),
