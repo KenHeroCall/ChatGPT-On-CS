@@ -40,6 +40,7 @@ class BackendServiceManager {
       this.port = port;
     }
 
+    if (!fs.existsSync(this.executablePath)) { console.log('backend exe not found, skip:', this.executablePath); return; }
     this.launchProcess(this.port);
 
     // 监听退出事件并可能重启
